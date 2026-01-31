@@ -1,0 +1,67 @@
+Cookies - Chocolate|Single|35
+Cookies - Chocolate|Pack of 2|25
+Cookies - Chocolate|Pack of 4|20
+Cookies - Chocolate|Pack of 8|15
+Cookies - Oat|Single|34
+Cookies - Oat|Pack of 2|21
+Cookies - Oat|Pack of 4|20
+Cookies - Oat|Pack of 8|15
+Cookies - Butter|Single|41
+Cookies - Butter|Pack of 2|32
+Cookies - Butter|Pack of 4|25
+Cookies - Butter|Pack of 8|20
+Brownies|Single|40
+Brownies|Pack of 6|18
+Handmade Jams|Small (250g)|15
+Handmade Jams|Medium (500g)|11
+Handmade Jams|Large (750g)|10
+Croissant - Plain|Single|36
+Croissant - Plain|Pack of 2|23
+Croissant - Plain|Pack of 4|20
+Croissant - Butter|Single|28
+Croissant - Butter|Pack of 2|2
+Croissant - Butter|Pack of 4|15
+Croissant - Chocolate|Single|14
+Croissant - Chocolate|Pack of 2|20
+Croissant - Chocolate|Pack of 4|7
+Croissant - Almond|Single|24
+Croissant - Almond|Pack of 2|9
+Croissant - Almond|Pack of 4|0
+Muffins|Single|30
+Muffins|Pack of 2|20
+Muffins|Pack of 4|15
+Cupcakes|Single|35
+Cupcakes|Pack of 4|25
+Cupcakes|Pack of 6|20
+Coffee - Espresso|Small|50
+Coffee - Espresso|Medium|40
+Coffee - Espresso|Large|30
+Coffee - Cappuccino|Small|45
+Coffee - Cappuccino|Medium|35
+Coffee - Cappuccino|Large|25
+Coffee - Latte|Small|40
+Coffee - Latte|Medium|30
+Coffee - Latte|Large|20
+Milkshake - Chocolate|Small|30
+Milkshake - Chocolate|Medium|25
+Milkshake - Chocolate|Large|20
+Milkshake - Strawberry|Small|30
+Milkshake - Strawberry|Medium|25
+Milkshake - Strawberry|Large|20
+Milkshake - Vanilla|Small|30
+Milkshake - Vanilla|Medium|25
+Milkshake - Vanilla|Large|20
+Fresh Juice - Orange|Small|40
+Fresh Juice - Orange|Medium|30
+Fresh Juice - Orange|Large|20
+Fresh Juice - Apple|Small|34
+Fresh Juice - Apple|Medium|30
+Fresh Juice - Apple|Large|20
+Fresh Juice - Mixed Berry|Small|30
+Fresh Juice - Mixed Berry|Medium|25
+Fresh Juice - Mixed Berry|Large|20
+Banana Bread|Slice|25
+Banana Bread|Half Loaf|15
+Banana Bread|Full Loaf|10
+Cinnamon Rolls|Single|30
+Cinnamon Rolls|Pack of 4|15

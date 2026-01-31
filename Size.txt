@@ -1,0 +1,22 @@
+Single,Pack of 2,Pack of 4,Pack of 8
+Single,Pack of 2,Pack of 4,Pack of 8
+Single,Pack of 2,Pack of 4,Pack of 8
+Single,Pack of 6
+Small (250g),Medium (500g),Large (750g)
+Single,Pack of 2,Pack of 4
+Single,Pack of 2,Pack of 4
+Single,Pack of 2,Pack of 4
+Single,Pack of 2,Pack of 4
+Single,Pack of 2,Pack of 4
+Single,Pack of 4,Pack of 6
+Small,Medium,Large
+Small,Medium,Large
+Small,Medium,Large
+Small,Medium,Large
+Small,Medium,Large
+Small,Medium,Large
+Small,Medium,Large
+Small,Medium,Large
+Small,Medium,Large
+Slice,Half Loaf,Full Loaf
+Single,Pack of 4

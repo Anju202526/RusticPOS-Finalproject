@@ -1,0 +1,70 @@
+========= STOCK REPORT =========
+Product | Size | Stock Quantity
+--------------------------------
+Cookies - Chocolate|Single - 40 units
+Cookies - Chocolate|Pack of 2 - 26 units
+Cookies - Chocolate|Pack of 4 - 20 units
+Cookies - Chocolate|Pack of 8 - 15 units
+Cookies - Oat|Single - 35 units
+Cookies - Oat|Pack of 2 - 21 units
+Cookies - Oat|Pack of 4 - 20 units
+Cookies - Oat|Pack of 8 - 15 units
+Cookies - Butter|Single - 45 units
+Cookies - Butter|Pack of 2 - 32 units
+Cookies - Butter|Pack of 4 - 25 units
+Cookies - Butter|Pack of 8 - 20 units
+Brownies|Single - 42 units
+Brownies|Pack of 6 - 20 units
+Handmade Jams|Small (250g) - 22 units
+Handmade Jams|Medium (500g) - 13 units
+Handmade Jams|Large (750g) - 12 units
+Croissant - Plain|Single - 40 units
+Croissant - Plain|Pack of 2 - 23 units
+Croissant - Plain|Pack of 4 - 20 units
+Croissant - Butter|Single - 35 units
+Croissant - Butter|Pack of 2 - 7 units
+Croissant - Butter|Pack of 4 - 15 units
+Croissant - Chocolate|Single - 18 units
+Croissant - Chocolate|Pack of 2 - 20 units
+Croissant - Chocolate|Pack of 4 - 8 units
+Croissant - Almond|Single - 25 units
+Croissant - Almond|Pack of 2 - 9 units
+**Croissant - Almond|Pack of 4** - **0** units (Low Stock)
+Muffins|Single - 30 units
+Muffins|Pack of 2 - 20 units
+Muffins|Pack of 4 - 15 units
+Cupcakes|Single - 35 units
+Cupcakes|Pack of 4 - 25 units
+Cupcakes|Pack of 6 - 20 units
+Coffee - Espresso|Small - 50 units
+Coffee - Espresso|Medium - 40 units
+Coffee - Espresso|Large - 30 units
+Coffee - Cappuccino|Small - 45 units
+Coffee - Cappuccino|Medium - 35 units
+Coffee - Cappuccino|Large - 25 units
+Coffee - Latte|Small - 40 units
+Coffee - Latte|Medium - 30 units
+Coffee - Latte|Large - 20 units
+Milkshake - Chocolate|Small - 30 units
+Milkshake - Chocolate|Medium - 25 units
+Milkshake - Chocolate|Large - 20 units
+Milkshake - Strawberry|Small - 30 units
+Milkshake - Strawberry|Medium - 25 units
+Milkshake - Strawberry|Large - 20 units
+Milkshake - Vanilla|Small - 30 units
+Milkshake - Vanilla|Medium - 25 units
+Milkshake - Vanilla|Large - 20 units
+Fresh Juice - Orange|Small - 40 units
+Fresh Juice - Orange|Medium - 30 units
+Fresh Juice - Orange|Large - 20 units
+Fresh Juice - Apple|Small - 35 units
+Fresh Juice - Apple|Medium - 30 units
+Fresh Juice - Apple|Large - 20 units
+Fresh Juice - Mixed Berry|Small - 30 units
+Fresh Juice - Mixed Berry|Medium - 25 units
+Fresh Juice - Mixed Berry|Large - 20 units
+Banana Bread|Slice - 25 units
+Banana Bread|Half Loaf - 15 units
+Banana Bread|Full Loaf - 10 units
+Cinnamon Rolls|Single - 30 units
+Cinnamon Rolls|Pack of 4 - 15 units

@@ -1,0 +1,67 @@
+Cookies - Chocolate|Single|1.50
+Cookies - Chocolate|Pack of 2|2.80
+Cookies - Chocolate|Pack of 4|5.20
+Cookies - Chocolate|Pack of 8|9.80
+Cookies - Oat|Single|1.40
+Cookies - Oat|Pack of 2|2.60
+Cookies - Oat|Pack of 4|5.00
+Cookies - Oat|Pack of 8|9.50
+Cookies - Butter|Single|1.30
+Cookies - Butter|Pack of 2|2.50
+Cookies - Butter|Pack of 4|4.80
+Cookies - Butter|Pack of 8|9.00
+Brownies|Single|2.20
+Brownies|Pack of 6|10.50
+Handmade Jams|Small (250g)|3.50
+Handmade Jams|Medium (500g)|5.00
+Handmade Jams|Large (750g)|6.50
+Croissant - Plain|Single|2.00
+Croissant - Plain|Pack of 2|3.80
+Croissant - Plain|Pack of 4|7.20
+Croissant - Butter|Single|2.20
+Croissant - Butter|Pack of 2|4.00
+Croissant - Butter|Pack of 4|7.50
+Croissant - Chocolate|Single|2.50
+Croissant - Chocolate|Pack of 2|4.50
+Croissant - Chocolate|Pack of 4|8.20
+Croissant - Almond|Single|2.80
+Croissant - Almond|Pack of 2|5.00
+Croissant - Almond|Pack of 4|9.00
+Muffins|Single|2.20
+Muffins|Pack of 2|4.00
+Muffins|Pack of 4|5.80
+Cupcakes|Single|2.50
+Cupcakes|Pack of 4|8.50
+Cupcakes|Pack of 6|11.50
+Coffee - Espresso|Small|2.20
+Coffee - Espresso|Medium|2.80
+Coffee - Espresso|Large|3.20
+Coffee - Cappuccino|Small|2.80
+Coffee - Cappuccino|Medium|3.40
+Coffee - Cappuccino|Large|3.90
+Coffee - Latte|Small|3.00
+Coffee - Latte|Medium|3.60
+Coffee - Latte|Large|4.20
+Milkshake - Chocolate|Small|3.80
+Milkshake - Chocolate|Medium|4.50
+Milkshake - Chocolate|Large|5.20
+Milkshake - Strawberry|Small|3.80
+Milkshake - Strawberry|Medium|4.50
+Milkshake - Strawberry|Large|5.20
+Milkshake - Vanilla|Small|3.80
+Milkshake - Vanilla|Medium|4.50
+Milkshake - Vanilla|Large|5.20
+Fresh Juice - Orange|Small|2.50
+Fresh Juice - Orange|Medium|3.00
+Fresh Juice - Orange|Large|3.50
+Fresh Juice - Apple|Small|2.30
+Fresh Juice - Apple|Medium|2.80
+Fresh Juice - Apple|Large|3.30
+Fresh Juice - Mixed Berry|Small|3.00
+Fresh Juice - Mixed Berry|Medium|3.50
+Fresh Juice - Mixed Berry|Large|4.00
+Banana Bread|Slice|1.80
+Banana Bread|Half Loaf|3.50
+Banana Bread|Full Loaf|6.50
+Cinnamon Rolls|Single|2.20
+Cinnamon Rolls|Pack of 4|7.80
